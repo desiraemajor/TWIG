@@ -1,4 +1,9 @@
 # TWIG
 Repository for the TUM Wake Inflow Generator
 
+This code requires hipersim to generate the Mann box for the wake-added turbulence module. Additional information about using and compiling hipersim for python can be found at https://hipersim.pages.windenergy.dtu.dk/hipersim/.
+
+Preliminary verification of this work is published in:
+Major D, Krause J, Shah A, and CL Bottasso (2026) An efficient turbulent wake generator for wind turbine load response including steered wakes, _Journal of Physics: Conference Series_, (accepted).
+
 Development of this code was supported by the MERIDIONAL project, which receives funding from the European Union’s Horizon Europe Programme under the grant agreement No. 101084216.
