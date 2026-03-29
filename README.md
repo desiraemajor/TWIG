@@ -1,5 +1,4 @@
-# TWIG
-Repository for the TUM Wake Inflow Generator (TWIG)
+# TWIG: TUM Wake Inflow Generator
 
 TWIG is a 2-D dynamic wake meandering (DWM) model for the efficient generation of TurbSim-format time series of turbine wakes at any desired downstream distance for use in extensive waked-turbine load studies using aeroelastic codes, such as OpenFAST.
 
