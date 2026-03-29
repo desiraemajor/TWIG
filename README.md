@@ -1,5 +1,5 @@
 # TWIG
-Repository for the TUM Wake Inflow Generator
+Repository for the TUM Wake Inflow (TWIG)
 
 This code requires hipersim to generate the Mann box for the wake-added turbulence module. Additional information about using and compiling hipersim for python can be found at https://hipersim.pages.windenergy.dtu.dk/hipersim/.
 
