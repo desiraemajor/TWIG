@@ -1,6 +1,8 @@
 # TWIG
 Repository for the TUM Wake Inflow (TWIG)
 
+TWIG is a 2-D dynamic wake meandering (DWM) model for the efficient generation of TurbSim-like time series of turbine wakes at any desired downstream distance for use in extensive waked-turbine load studies using aeroelastic codes, such as OpenFAST.
+
 This code requires hipersim to generate the Mann box for the wake-added turbulence module. Additional information about using and compiling hipersim for python can be found at https://hipersim.pages.windenergy.dtu.dk/hipersim/.
 
 Methodology details and preliminary verification of this work are published in:
