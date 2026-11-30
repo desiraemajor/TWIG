@@ -4,6 +4,8 @@ TWIG is a 2-D dynamic wake meandering (DWM) model for the efficient generation o
 
 This code requires hipersim to generate the Mann box for the wake-added turbulence module. Additional information about using and compiling hipersim for python can be found at https://hipersim.pages.windenergy.dtu.dk/hipersim/.
 
+Additionally, this code requires TurbSim to generate the freestream inflow. To download the TurbSim stand-alone executable, please visit https://www.nlr.gov/wind/nwtc/turbsim. An example TurbSim template file for editing is already included in the TurbSim folder.
+
 Methodology details and verification of this work are published in:
 Major D, Krause J, Shah A, and CL Bottasso (2026) An efficient turbulent wake generator for wind turbine load response including steered wakes, _Journal of Physics: Conference Series_, (accepted).
 
