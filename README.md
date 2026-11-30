@@ -6,7 +6,7 @@ This code requires hipersim to generate the Mann box for the wake-added turbulen
 
 Additionally, this code requires TurbSim to generate the freestream inflow. To download the TurbSim stand-alone executable, please visit https://www.nlr.gov/wind/nwtc/turbsim. An example TurbSim template file for editing is already included in the TurbSim folder.
 
-Methodology details and verification of this work are published in:
-Major D, Krause J, Shah A, and CL Bottasso (2026) An efficient turbulent wake generator for wind turbine load response including steered wakes, _Journal of Physics: Conference Series_, (accepted).
+Methodology details and verification of this code are published in:
+D Major _et al._ 2026 _J. Phys.: Conf. Ser._, **3224** 032101.
 
 Development of this code has been partially supported by the MERIDIONAL project, which receives funding from the European Union’s Horizon Europe Programme under the grant agreement No. 101084216, and the NearWake project, which receives funding from the German Federal Ministry for Economic Affairs and Climate Action (BMWK) under agreement number FKZ:03EE3097E.
